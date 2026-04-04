@@ -4,7 +4,7 @@
     --color-bg: #0a0a0f;
     --color-accept: #ff3c5f;
     --color-text: #f5f0e8;
-    --colot-white: #fff;
+    --color-white: #fff;
 }
 
 body { background: var(--color-bg); color: var(--color-text); font-family: 'Mulish', sans-serif; overflow-x: hidden; }
@@ -63,10 +63,10 @@ body { background: var(--color-bg); color: var(--color-text); font-family: 'Muli
 /* FEATURED */
 .featured { display: grid; grid-template-columns: 1fr 1fr; min-height: 500px; border-top: 1px solid rgba(255,255,255,0.08); }
 .featured__quote-block { background: var(--color-accept); padding: 80px 60px; display: flex; flex-direction: column; justify-content: space-between; }
-.featured__quote { font-family: 'Unbounded', sans-serif; font-size: clamp(28px, 3vw, 48px); font-weight: 900; line-height: 1.15; letter-spacing: -1px; color: var(--colot-white); }
+.featured__quote { font-family: 'Unbounded', sans-serif; font-size: clamp(28px, 3vw, 48px); font-weight: 900; line-height: 1.15; letter-spacing: -1px; color: var(--color-white); }
 .featured__author { display: flex; align-items: center; gap: 16px; }
 .featured__author-avatar { width: 48px; height: 48px; border-radius: 50%; background: rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; font-size: 20px; }
-.featured__author-name { font-family: 'Unbounded', sans-serif; font-size: 14px; font-weight: 700; color: var(--colot-white); }
+.featured__author-name { font-family: 'Unbounded', sans-serif; font-size: 14px; font-weight: 700; color: var(--color-white); }
 .featured__autho-course { font-size: 12px; color: rgba(255,255,255,0.65); margin-top: 2px; }
 .featured__content { padding: 80px 60px; background: #1a1a2e; display: flex; flex-direction: column; justify-content: center; }
 .featured__tag { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #ff9f1c; font-weight: 700; margin-bottom: 24px; }
@@ -111,9 +111,9 @@ body { background: var(--color-bg); color: var(--color-text); font-family: 'Muli
 .cta::before { content: '♪'; position: absolute; font-size: 400px; opacity: 0.05; left: -60px; top: -80px; line-height: 1; font-family: 'Unbounded', sans-serif; }
 .cta::after { content: '♫'; position: absolute; font-size: 300px; opacity: 0.05; right: -20px; bottom: -60px; line-height: 1; }
 .cta .ct_inner { position: relative; z-index: 2; }
-.cta__inner h2 { font-family: 'Unbounded', sans-serif; font-size: clamp(36px, 5vw, 72px); font-weight: 900; letter-spacing: -2px; color: var(--colot-white); line-height: 1.0; margin-bottom: 20px; }
+.cta__inner h2 { font-family: 'Unbounded', sans-serif; font-size: clamp(36px, 5vw, 72px); font-weight: 900; letter-spacing: -2px; color: var(--color-white); line-height: 1.0; margin-bottom: 20px; }
 .cta__inner p { font-size: 17px; color: rgba(255,255,255,0.75); max-width: 460px; margin: 0 auto 44px; line-height: 1.7; }
-.cta__button { background: var(--colot-white); color: var(--color-accept); border: none; padding: 20px 52px; font-family: 'Unbounded', sans-serif; font-size: 13px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; transition: all 0.2s; }
+.cta__button { background: var(--color-white); color: var(--color-accept); border: none; padding: 20px 52px; font-family: 'Unbounded', sans-serif; font-size: 13px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; transition: all 0.2s; }
 .cta__button:hover { transform: scale(1.04); }
 
 /* FOOTER */
